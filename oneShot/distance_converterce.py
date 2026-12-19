@@ -1,0 +1,1 @@
+dis=input("Give the distance in miles, and it will return in kilometers, and vice versa (In the form [amt] [unit] eg: 4 km or 2 mi\nDistance: "); input(str(float(dis.split()[0])*1.61**(2-(3**('k' in dis.lower()))))[:5]+[' mi',' km'][0**('k' in dis.lower())])
